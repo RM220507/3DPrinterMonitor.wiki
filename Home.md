@@ -1,5 +1,4 @@
 # Welcome to the 3DPrinterMonitor wiki!
-**Ryan Mitcham - 2023**
 
 This is a relatively simple project built off a Raspberry Pi to allow me to monitor my 3D Printer (that isn't compatible with OctoPrint) from around my house.
 
